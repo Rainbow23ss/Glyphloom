@@ -4,6 +4,16 @@ Animated ASCII art studio for Windows 10/11 (64-bit).
 
 Download `Glyphloom.exe` from [Releases](https://github.com/Rainbow23ss/Glyphloom/releases) and run it; nothing needs installing.
 
+![The Glyphloom editor: ready-made scenes on the left, a sunrise made of characters in the middle with its timeline, layers and settings on the right](docs/editor.png)
+
+## Made with Glyphloom
+
+These GIFs come straight from the built-in scenes.
+
+| Sunset | Puppy in the garden | Aquarium |
+| :---: | :---: | :---: |
+| ![A sun setting over a wavy sea, drawn in characters](docs/sunset.gif) | ![A puppy sitting in the grass, drawn in characters](docs/puppy.gif) | ![Fish and bubbles in an aquarium, drawn in characters](docs/aquarium.gif) |
+
 ## Seeing "Windows protected your PC"?
 
 The first time you open Glyphloom, Windows may show a blue warning. Here is how to get past it:
@@ -31,6 +41,12 @@ would like to check it, or you can [build it yourself](#build) instead.
 - Export: MP4, WebM, GIF, PNG, text, web page; transparent background for WebM, GIF and PNG.
 - Saved artworks: `Documents\Glyphloom`. Settings and the working draft: `%LOCALAPPDATA%\Glyphloom`.
 - Uses the Microsoft Edge WebView2 Runtime, which ships with Windows 11 and current Windows 10.
+
+## More screenshots
+
+| Themes | Export |
+| :---: | :---: |
+| ![The theme picker with six still and four slowly moving themes](docs/themes.png) | ![The export window with video, GIF, picture, text and web page](docs/export.png) |
 
 ## Build
 
