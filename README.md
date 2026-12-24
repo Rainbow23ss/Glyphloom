@@ -1,0 +1,28 @@
+# Glyphloom
+
+Animated ASCII art studio for Windows 10/11 (64-bit). Run `Glyphloom.exe`; nothing needs installing.
+
+- Interface: English by default, Turkish with the EN/TR switch.
+- Themes: six still, four slowly moving (View > Themes, Ctrl+T). The movement can be switched off there.
+- Video and GIF: any part up to 240 frames becomes a layer (Create > Video or GIF, or drop the file on the canvas).
+- Timeline (T): scene length, when each layer appears, keyframes (K), ready-made entrances and exits, seamless loop.
+- Drawing: brush, eraser, shapes (S), fill (F), and moving or copying part of a drawing (M).
+- Music: layers can react to bass, voice or treble. The sound is stored inside the artwork file (up to 20 MB).
+- Spotify: Create > Spotify (or the "Now playing" scene) follows the Spotify app on this PC: song name, artist, cover and live
+  loudness. It uses Windows itself, no account or internet. The sound is only measured, never stored. `GLYPHLOOM_PLAYER` follows another program (testing).
+- Pictures: drop anywhere, paste (Ctrl+V), pick or open. The kind is read from the file itself (PNG, JPG, GIF, WebP, BMP, AVIF, SVG,
+  ICO, TIFF, and HEIC when Windows can read it), and contrast is set automatically.
+- Export: MP4, WebM, GIF, PNG, text, web page; transparent background for WebM, GIF and PNG.
+- Saved artworks: `Documents\Glyphloom`. Settings and the working draft: `%LOCALAPPDATA%\Glyphloom`.
+- Uses the Microsoft Edge WebView2 Runtime, which ships with Windows 11 and current Windows 10.
+
+## Build
+
+Needs the .NET 10 SDK. In `src`:
+
+    dotnet publish -c Release -o ../build
+
+`Program.cs` is the window, files and dialogs. `web/` is the interface, embedded into the .exe:
+`engine.js` draws, `app.js` is the editor, `i18n.js` holds the Turkish text, `gif.js` writes GIFs,
+`media.js` reads videos, GIFs and music.
+Fonts (Rubik, JetBrains Mono) are under the SIL Open Font License; see `web/fonts`.

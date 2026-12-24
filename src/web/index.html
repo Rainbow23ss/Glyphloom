@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="plum"><head><meta charset="utf-8"><title>Glyphloom</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="amb" aria-hidden="true"><i></i><i></i><b></b><b></b></div>
+<header id="top">
+ <svg id="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 6h14M6 10.500h20M4.500 15h23" stroke="#ffb35c"/><path d="M4 20q4-3 8 0t8 0 8 0" stroke="#ff6f8f"/><path d="M4 26q4 3 8 0t8 0 8 0" stroke="#a37cf5"/></svg>
+ <nav id="menus"><button data-m="file" data-t="File"></button><button data-m="edit" data-t="Edit"></button><button data-m="view" data-t="View"></button><button data-m="help" data-t="Help"></button></nav>
+ <div id="doc"><input id="name" maxlength="60" spellcheck="false" data-tt="Artwork name"><span id="state"></span></div>
+ <div class="end">
+  <button class="ib" id="undo" data-i="undo" data-tt="Undo (Ctrl+Z)"></button><button class="ib" id="redo" data-i="redo" data-tt="Redo (Ctrl+Y)"></button>
+  <button id="luck" data-tt="Build a random scene (Ctrl+R)"><i data-i="dice"></i><span data-t="Surprise me"></span></button>
+  <button class="ib" id="thm" data-i="palette" data-tt="Themes (Ctrl+T)"></button>
+  <div class="seg" id="lang" data-tt="Language"><button data-l="en" title="English">EN</button><button data-l="tr" title="Türkçe">TR</button></div>
+  <button id="save" data-tt="Save to My artworks (Ctrl+S)"><span data-t="Save"></span></button>
+  <button id="out" class="go" data-tt="Export (Ctrl+E)"><i data-i="export"></i><span data-t="Export"></span></button>
+ </div>
+</header>
+<main>
+ <nav id="rail"></nav>
+ <aside id="left"><div class="ph"><h2 id="lh"></h2><button class="ib" id="lfold" data-i="folder" data-tt="Open the artworks folder" hidden></button></div><div id="find"><i data-i="search"></i><input id="q" type="search" data-ph="Search elements"></div><div id="lc"></div></aside>
+ <section id="mid">
+  <div id="tools">
+   <div class="seg" id="tool"><button data-k="select" data-i="select" data-tt="Select and move (V)"></button><button data-k="brush" data-i="brush" data-tt="Brush (B)"></button><button data-k="eraser" data-i="eraser" data-tt="Eraser (E)"></button><button data-k="shape" data-i="shape" data-tt="Shapes (S)"></button><button data-k="fill" data-i="fill" data-tt="Fill (F)"></button><button data-k="area" data-i="area" data-tt="Select part of a drawing (M)"></button></div>
+   <div id="opts"></div><span class="sp"></span>
+   <select id="asp" data-tt="Canvas shape"></select>
+   <button class="ib" id="guides" data-i="guides" data-tt="Composition guides (G)"></button><button class="ib" id="full" data-i="full" data-tt="Full-screen preview (F11)"></button>
+  </div>
+  <div id="hold"><canvas id="stage" tabindex="0" data-tt-aria="Canvas"></canvas><div id="grid" hidden></div>
+   <div id="mar" hidden></div><div id="box" hidden><i id="rot"></i><i id="siz"></i></div><div id="empty" hidden><b data-t="A blank canvas"></b><span data-t="Pick something on the left, drop or paste a picture, or press B and start drawing."></span></div></div>
+  <div id="play"><button class="ib" id="rew" data-i="rewind" data-tt="Back to the start (Home)"></button><button class="ib big" id="pp" data-tt="Play or pause (Space)"></button><output id="time">00:00.0</output>
+   <label><span data-t="Speed"></span><input type="range" id="spd" min="0" max="3" step="0.1"><output id="spdO"></output></label>
+   <label><span data-t="Density"></span><input type="range" id="den" min="40" max="220" step="2"><output id="denO"></output></label><button class="ib on" id="spb" data-i="disc" hidden></button><button class="ib" id="vol" data-tt="Sound on or off" hidden></button><button class="ib" id="tlb" data-i="time" data-tt="Timeline (T)"></button></div>
+  <div id="tl" hidden><div class="tb"><label><span data-t="Length"></span><input class="n" type="number" id="tdur" min="1" max="600" step="0.5"></label><button id="tkey" data-tt="Add keyframe (K)"><i data-i="key"></i><span class="x" data-t="Keyframe"></span></button><button id="tani" data-tt="Ready-made entrances and exits"><i data-i="wand"></i><span data-t="Animate"></span></button><span id="tks" hidden><select id="tease" data-tt="How it arrives"></select><button class="ib" id="tdel" data-i="trash" data-tt="Delete keyframe (Del)"></button></span><span class="sp"></span><label class="ck" data-tt="The end dissolves into the beginning"><input type="checkbox" id="tloop"><span data-t="Seamless loop"></span></label><button id="tclr" data-t="Remove" data-tt="Remove the timeline"></button></div>
+   <div id="tr"></div></div>
+ </section>
+ <aside id="right">
+  <section id="pl"><div class="ph"><h2 data-t="Layers"></h2><button class="ib" id="ldup" data-i="copy" data-tt="Duplicate (Ctrl+D)"></button><button class="ib" id="ldel" data-i="trash" data-tt="Delete (Del)"></button></div><div id="lays"></div></section>
+  <section id="ins"></section>
+ </aside>
+</main>
+<footer id="bar"><span id="hint"></span><span id="s1"></span><span id="s2"></span><span id="s3"></span></footer>
+<div id="menu" role="menu" hidden></div><div id="say" role="status" hidden></div>
+<dialog id="dNew" class="wide"><div class="dh"><div><h2 data-t="Welcome to Glyphloom"></h2><p data-t="Weave moving pictures out of plain characters. Start from a scene and change anything you like."></p></div><button class="ib" data-x data-i="close" data-tt="Close"></button></div><div id="wel"></div>
+ <div class="df"><label class="ck"><input type="checkbox" id="wshow"><span data-t="Show this at startup"></span></label><span class="sp"></span><button id="wopen" data-t="Open a file…"></button><button id="wblank" class="go" data-t="Blank canvas"></button></div></dialog>
+<dialog id="dOut" class="wide"><div class="dh"><h2 data-t="Export"></h2><button class="ib" data-x data-i="close" data-tt="Close"></button></div>
+ <div id="ex"><div id="fmts"></div><div id="exr"><canvas id="exc"></canvas><div id="exo"></div></div></div>
+ <div class="df"><span id="exm" role="status"></span><progress id="exp" max="1" hidden></progress><span class="sp"></span><button id="exs" hidden data-t="Stop"></button><button id="exshow" hidden data-t="Show in folder"></button><button id="exgo" class="go"></button></div></dialog>
+<dialog id="dThm" class="wide"><div class="dh"><div><h2 data-t="Themes"></h2><p data-t="Changes the look of the program, not your artwork."></p></div><button class="ib" data-x data-i="close" data-tt="Close"></button></div><div id="ths"></div>
+ <div class="df"><label class="ck"><input type="checkbox" id="thmv"><span data-t="Let moving themes move"></span></label></div></dialog>
+<dialog id="dVid" class="wide"><div class="dh"><div><h2 data-t="Add video"></h2><p data-t="Choose the part you want. It becomes a layer you can move, colour and animate."></p></div><button class="ib" data-x data-i="close" data-tt="Close"></button></div>
+ <div id="vx"><canvas id="vc"></canvas><div id="vo"></div></div>
+ <div class="df"><span id="vm" role="status"></span><progress id="vp" max="1" hidden></progress><span class="sp"></span><button id="vgo" class="go" data-t="Add to scene"></button></div></dialog>
+<dialog id="dKeys"><div class="dh"><h2 data-t="Keyboard shortcuts"></h2><button class="ib" data-x data-i="close" data-tt="Close"></button></div><div id="keys"></div></dialog>
+<input type="file" id="fimg" accept="image/*,.heic,.heif,.tif,.tiff,.jfif" multiple hidden><input type="file" id="fvid" accept="video/*,image/gif,image/webp,image/apng" hidden><input type="file" id="faud" accept="audio/*,video/mp4,video/webm" hidden>
+<script src="i18n.js"></script><script src="engine.js"></script><script src="gif.js"></script><script src="media.js"></script><script src="app.js"></script>
+</body></html>

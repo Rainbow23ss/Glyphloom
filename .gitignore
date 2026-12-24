@@ -1,0 +1,7 @@
+build/
+bin/
+obj/
+.vs/
+*.user
+# The program itself is attached to Releases
+Glyphloom.exe
