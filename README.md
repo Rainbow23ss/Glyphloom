@@ -1,8 +1,10 @@
-# Glyphloom
+<h1 align="center"><img src="docs/logo.png" alt="Glyphloom: weave moving pictures out of plain characters" width="820"></h1>
 
-Animated ASCII art studio for Windows 10/11 (64-bit).
+<p align="center">Make animated ASCII art from scenes, pictures, videos, music and your own drawings.</p>
 
-Download `Glyphloom.exe` from [Releases](https://github.com/Rainbow23ss/Glyphloom/releases) and run it; nothing needs installing.
+<p align="center"><a href="https://github.com/Rainbow23ss/Glyphloom/releases/latest"><img src="docs/download.png" alt="Download Glyphloom for Windows 10/11, 64-bit" width="380"></a></p>
+
+<p align="center"><a href="#features">Features</a> · <a href="#screenshots">Screenshots</a> · <a href="#seeing-windows-protected-your-pc">Windows warning?</a> · <a href="#build">Build it yourself</a></p>
 
 ![The Glyphloom editor: ready-made scenes on the left, a sunrise made of characters in the middle with its timeline, layers and settings on the right](docs/editor.png)
 
@@ -13,6 +15,39 @@ These GIFs come straight from the built-in scenes.
 | Sunset | Puppy in the garden | Aquarium |
 | :---: | :---: | :---: |
 | ![A sun setting over a wavy sea, drawn in characters](docs/sunset.gif) | ![A puppy sitting in the grass, drawn in characters](docs/puppy.gif) | ![Fish and bubbles in an aquarium, drawn in characters](docs/aquarium.gif) |
+
+## Features
+
+**Create**
+
+- Start from 11 ready-made scenes, or build your own from backdrops, objects and text
+- Drop, paste or open a picture and it becomes ASCII, with the contrast set for you
+- Turn any part of a video or GIF into a layer (up to 240 frames)
+- Draw with a brush, shapes and fill, and move or copy parts of a drawing
+
+**Animate**
+
+- Timeline with keyframes, ready-made entrances and exits, and seamless loops
+- Adjust motion, colours, characters and speed for each layer
+
+**Music**
+
+- Layers grow, jump, shake or light up with the bass, voice or treble of a song (up to 20 MB)
+- Follow the Spotify app on your PC: song name, artist, cover and live reaction to the sound.
+  No account connection is needed, and the sound is only measured, never stored
+
+**Export**
+
+- MP4, WebM, GIF, PNG, plain text or a web page
+- Transparent background for WebM, GIF and PNG
+
+The interface is in English and Turkish, with 10 themes.
+
+## Screenshots
+
+| Export | Themes |
+| :---: | :---: |
+| ![The export window with video, GIF, picture, text and web page](docs/export.png) | ![The theme picker with six still and four slowly moving themes](docs/themes.png) |
 
 ## Seeing "Windows protected your PC"?
 
@@ -26,27 +61,12 @@ would like to check it, or you can [build it yourself](#build) instead.
 
 **Türkçe Windows'ta:** önce **Ek bilgi**, sonra **Yine de çalıştır** düğmesine bas.
 
-## Features
+## Good to know
 
-- Interface: English by default, Turkish with the EN/TR switch.
-- Themes: six still, four slowly moving (View > Themes, Ctrl+T). The movement can be switched off there.
-- Video and GIF: any part up to 240 frames becomes a layer (Create > Video or GIF, or drop the file on the canvas).
-- Timeline (T): scene length, when each layer appears, keyframes (K), ready-made entrances and exits, seamless loop.
-- Drawing: brush, eraser, shapes (S), fill (F), and moving or copying part of a drawing (M).
-- Music: layers can react to bass, voice or treble. The sound is stored inside the artwork file (up to 20 MB).
-- Spotify: Create > Spotify (or the "Now playing" scene) follows the Spotify app on this PC: song name, artist, cover and live
-  loudness. It uses Windows itself, no account or internet. The sound is only measured, never stored. `GLYPHLOOM_PLAYER` follows another program (testing).
-- Pictures: drop anywhere, paste (Ctrl+V), pick or open. The kind is read from the file itself (PNG, JPG, GIF, WebP, BMP, AVIF, SVG,
-  ICO, TIFF, and HEIC when Windows can read it), and contrast is set automatically.
-- Export: MP4, WebM, GIF, PNG, text, web page; transparent background for WebM, GIF and PNG.
-- Saved artworks: `Documents\Glyphloom`. Settings and the working draft: `%LOCALAPPDATA%\Glyphloom`.
-- Uses the Microsoft Edge WebView2 Runtime, which ships with Windows 11 and current Windows 10.
-
-## More screenshots
-
-| Themes | Export |
-| :---: | :---: |
-| ![The theme picker with six still and four slowly moving themes](docs/themes.png) | ![The export window with video, GIF, picture, text and web page](docs/export.png) |
+- Pictures: PNG, JPG, GIF, WebP, BMP, AVIF, SVG, ICO and TIFF. HEIC works when Windows can read it.
+- Your artworks are saved in `Documents\Glyphloom`, settings and the working draft in `%LOCALAPPDATA%\Glyphloom`.
+- Glyphloom uses the Microsoft Edge WebView2 Runtime, which ships with Windows 11 and current Windows 10.
+- Found a bug or have an idea? [Open an issue](https://github.com/Rainbow23ss/Glyphloom/issues).
 
 ## Build
 
@@ -58,3 +78,5 @@ Needs the .NET 10 SDK. In `src`:
 `engine.js` draws, `app.js` is the editor, `i18n.js` holds the Turkish text, `gif.js` writes GIFs,
 `media.js` reads videos, GIFs and music.
 Fonts (Rubik, JetBrains Mono) are under the SIL Open Font License; see `web/fonts`.
+
+Set `GLYPHLOOM_PLAYER` to a program's name to follow that program instead of Spotify (for testing).
