@@ -1,6 +1,22 @@
 # Glyphloom
 
-Animated ASCII art studio for Windows 10/11 (64-bit). Run `Glyphloom.exe`; nothing needs installing.
+Animated ASCII art studio for Windows 10/11 (64-bit).
+
+Download `Glyphloom.exe` from [Releases](https://github.com/Rainbow23ss/Glyphloom/releases) and run it; nothing needs installing.
+
+## Seeing "Windows protected your PC"?
+
+The first time you open Glyphloom, Windows may show a blue warning. Here is how to get past it:
+
+![Step 1: click "More info". Step 2: check that the app is Glyphloom.exe, then click "Run anyway".](docs/windows-warning.png)
+
+**Why does this happen?** Windows can show this for new downloads that have no paid code-signing certificate, so it does not
+recognise the publisher. Only continue if you downloaded the file from this repository. The full source code is here if you
+would like to check it, or you can [build it yourself](#build) instead.
+
+**Türkçe Windows'ta:** önce **Ek bilgi**, sonra **Yine de çalıştır** düğmesine bas.
+
+## Features
 
 - Interface: English by default, Turkish with the EN/TR switch.
 - Themes: six still, four slowly moving (View > Themes, Ctrl+T). The movement can be switched off there.
